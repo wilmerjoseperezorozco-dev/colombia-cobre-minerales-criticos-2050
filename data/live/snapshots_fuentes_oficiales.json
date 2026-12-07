@@ -1,23 +1,23 @@
 {
   "nota_metodologica": "Snapshot de texto visible de páginas públicas sin API estructurada. No sustituye la lectura humana de los documentos oficiales (PDFs de UPME/SGC citados en docs/05-fuentes.md); su función es detectar cambios entre corridas.",
-  "ultima_corrida_utc": "2026-11-30T22:02:09.465200+00:00",
+  "ultima_corrida_utc": "2026-12-07T22:33:26.960673+00:00",
   "fuentes": [
     {
       "id": "anm_ronda_cobre",
       "institucion": "Agencia Nacional de Minería (ANM)",
       "url": "https://www.anm.gov.co/ronda-minera-cobre",
-      "consultado_utc": "2026-11-30T22:02:05.827933+00:00",
+      "consultado_utc": "2026-12-07T22:33:22.184879+00:00",
       "http_status": 200,
-      "longitud_texto_caracteres": 8598,
-      "hash_sha256": "0e701e5af0df698b3d730a232e3db1a1847dfecb2d5854a13b221c19fb4ee420",
-      "cambio_detectado_desde_ultima_corrida": false,
+      "longitud_texto_caracteres": 8685,
+      "hash_sha256": "76b799ab73997824b8d22697f0cda9cb273247ca5f1894775250ca1e935add2e",
+      "cambio_detectado_desde_ultima_corrida": true,
       "extracto_primeros_500_caracteres": "Ronda minera Cobre | Agencia Nacional de Minería ANM Skip to main content Ingreso intranet Formulario PQRS Línea de atención (601) 795 8080 A- A+ Trámites y servicios Participación Entidades Trámites y servicios Participación Entidades Mapa del sitio Mapa del sitio Menú Mapa del sitio MIC_MN_Menu principal micrositios Inicio Sector minero colombiano Rondas mineras Cadenas productivas Minería en cifras Actualidad Buscador Ronda minera Cobre Inicio Inicio Conozca toda la información sobre la ronda"
     },
     {
       "id": "anm_mapa_sitio_mineria",
       "institucion": "Agencia Nacional de Minería (ANM)",
       "url": "https://www.anm.gov.co/mapa-sitio-mineria-en-colombia",
-      "consultado_utc": "2026-11-30T22:02:06.806235+00:00",
+      "consultado_utc": "2026-12-07T22:33:23.772209+00:00",
       "http_status": 200,
       "longitud_texto_caracteres": 3007,
       "hash_sha256": "0000bbe8867561be03151827d6c3b531f337bc6f5519edd0fe479d9c4f6cb7f0",
@@ -28,10 +28,10 @@
       "id": "upme_home",
       "institucion": "Unidad de Planeación Minero-Energética (UPME)",
       "url": "https://www.upme.gov.co",
-      "consultado_utc": "2026-11-30T22:02:07.434749+00:00",
+      "consultado_utc": "2026-12-07T22:33:25.014290+00:00",
       "http_status": 200,
-      "longitud_texto_caracteres": 17858,
-      "hash_sha256": "19b77d3a5f74386d8dd0d03fe7e5a5427ebdf17ec5a65c1b4e5794498561015a",
+      "longitud_texto_caracteres": 16446,
+      "hash_sha256": "c576d43003b49cd64ad9a6be73467a7b8707282d198e6b21807472619a0cd966",
       "cambio_detectado_desde_ultima_corrida": true,
       "extracto_primeros_500_caracteres": "Home UPME - UPME Argo Inicio Nosotros Nuestra entidad ¿Quiénes somos? Nuestra historia Funciones y deberes Información de contacto, sedes y horarios Planeación institucional Financiero y Contable Proyectos de Inversión CIO UPME Gestión de Información Estadística Talento humano Asignación salarial Estructura organizacional Directorio de Servidores Contratistas Manual de Funciones Trabaje con nosotros Sintraminerales Contratación Documentos asociados a la contratación Procesos de contratación Cont"
     },
@@ -39,7 +39,7 @@
       "id": "sgc_home",
       "institucion": "Servicio Geológico Colombiano (SGC)",
       "url": "https://www.sgc.gov.co",
-      "consultado_utc": "2026-11-30T22:02:08.087814+00:00",
+      "consultado_utc": "2026-12-07T22:33:25.656687+00:00",
       "http_status": null,
       "error": "403 Client Error: Forbidden for url: https://www.sgc.gov.co/"
     },
@@ -47,34 +47,34 @@
       "id": "anla_home",
       "institucion": "Autoridad Nacional de Licencias Ambientales (ANLA)",
       "url": "https://www.anla.gov.co",
-      "consultado_utc": "2026-11-30T22:02:08.179707+00:00",
+      "consultado_utc": "2026-12-07T22:33:25.755421+00:00",
       "http_status": 200,
-      "longitud_texto_caracteres": 11471,
-      "hash_sha256": "bb7b5dcfc749d36a969af95ee00a53808c741a926c21e9c2619d29a52b14582a",
+      "longitud_texto_caracteres": 11242,
+      "hash_sha256": "9be224df595e3db357158391460cd1fc842f10497e054c9650be4607501b1c71",
       "cambio_detectado_desde_ultima_corrida": true,
       "extracto_primeros_500_caracteres": "ANLA Se abre en una nueva ventana. Accesibilidad Buscar Buscar Inicio Interprete de lengua de señas del título Inicio Volver al Inicio Enlaces directos a las secciones del inicio - Temás de Interés - Proyectos ANLA - Ingresa a - Noticias - Enlaces Directos - Redes Sociales Transparencia Interprete de lengua de señas del título Transparencia Transparencia y Acceso a la Información Pública En esta sección usted encontrará información de los siguientes temas: Información de Entidad Normativa Contra"
     }
   ],
   "historial": {
     "anm_ronda_cobre": {
-      "hash": "0e701e5af0df698b3d730a232e3db1a1847dfecb2d5854a13b221c19fb4ee420",
-      "ultima_corrida_utc": "2026-11-30T22:02:05.827933+00:00"
+      "hash": "76b799ab73997824b8d22697f0cda9cb273247ca5f1894775250ca1e935add2e",
+      "ultima_corrida_utc": "2026-12-07T22:33:22.184879+00:00"
     },
     "anm_mapa_sitio_mineria": {
       "hash": "0000bbe8867561be03151827d6c3b531f337bc6f5519edd0fe479d9c4f6cb7f0",
-      "ultima_corrida_utc": "2026-11-30T22:02:06.806235+00:00"
+      "ultima_corrida_utc": "2026-12-07T22:33:23.772209+00:00"
     },
     "upme_home": {
-      "hash": "19b77d3a5f74386d8dd0d03fe7e5a5427ebdf17ec5a65c1b4e5794498561015a",
-      "ultima_corrida_utc": "2026-11-30T22:02:07.434749+00:00"
+      "hash": "c576d43003b49cd64ad9a6be73467a7b8707282d198e6b21807472619a0cd966",
+      "ultima_corrida_utc": "2026-12-07T22:33:25.014290+00:00"
     },
     "sgc_home": {
       "hash": "d1cfcdacbd31dc53f42e45de8156924b9f3aca85e66fe4b91b21550e24257f26",
       "ultima_corrida_utc": "2026-11-16T19:20:16.018334+00:00"
     },
     "anla_home": {
-      "hash": "bb7b5dcfc749d36a969af95ee00a53808c741a926c21e9c2619d29a52b14582a",
-      "ultima_corrida_utc": "2026-11-30T22:02:08.179707+00:00"
+      "hash": "9be224df595e3db357158391460cd1fc842f10497e054c9650be4607501b1c71",
+      "ultima_corrida_utc": "2026-12-07T22:33:25.755421+00:00"
     }
   }
 }
