@@ -3,7 +3,7 @@
   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM",
   "unidad": "USD por tonelada métrica",
   "frecuencia": "mensual",
-  "extraido_utc": "2026-12-07T22:33:21.807312+00:00",
+  "extraido_utc": "2026-12-15T06:13:28.901355+00:00",
   "num_observaciones": 418,
   "rango_fechas": [
     "1992-01-01",
